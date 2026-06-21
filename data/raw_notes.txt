@@ -1,0 +1,26 @@
+Documentation assistant project.
+
+Main goal:
+Automatically generate documentation from unstructured inputs.
+
+Use cases:
+- Code to README or API documentation
+- Meeting transcript to meeting summary
+- Raw notes to structured documentation
+
+Tech stack:
+- Python
+- LangChain
+- Groq API
+- Streamlit
+- Logging
+- Environment variables
+
+Evaluation:
+Check accuracy, completeness, helpfulness, clarity, and hallucination risk.
+
+Future improvements:
+- Add RAG over full repositories
+- Add Docker support
+- Add GitHub Actions
+- Add PDF export

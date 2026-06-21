@@ -1,0 +1,13 @@
+Alice: Today we need to finalize the architecture of the Documentation Assistant.
+
+Bob: I think we should use LangChain for orchestration.
+
+Sara: We also need quality evaluation metrics.
+
+Alice: Good idea. We should evaluate accuracy, completeness, helpfulness, and clarity.
+
+Bob: I will implement the agent logic.
+
+Sara: I will prepare sample input and output files.
+
+Alice: Deadline is Friday.
